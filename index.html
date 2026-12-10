@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第一課（二）學習單｜從經驗到建議・實習分享會</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>
+:root{--teal:#0F5A5E;--tq:#2BA6A6;--cream:#FBF7EC;--ink:#12363A;--gold:#F2C14E;--soft:#4D6B6E;--line:#BFE3E2;--ok:#1E7B4A}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:'LXGW WenKai TC','Noto Sans TC',sans-serif;font-size:19px;line-height:1.55}
+header{background:var(--teal);color:var(--cream);padding:16px 16px 12px}
+header h1{margin:0;font-size:24px}header p{margin:2px 0 0;font-family:'Be Vietnam Pro',sans-serif;font-size:13px;color:#C9E6E6}
+.bulbs{display:flex;gap:14px;margin-bottom:8px}.bulbs i{width:12px;height:12px;border-radius:50%;display:block}
+.me{display:flex;gap:8px;margin-top:10px}.me input{flex:1;min-width:0;padding:8px 10px;border-radius:10px;border:0;font:inherit;font-size:16px}
+nav .tab{padding:4px 8px;font-size:14px}
+nav{position:sticky;top:0;z-index:5;background:var(--cream);display:flex;gap:6px;align-items:center;padding:8px 10px;border-bottom:2px solid var(--line)}
+nav .tab{flex:none;border:2px solid var(--tq);background:#fff;color:var(--teal);border-radius:999px;padding:6px 14px;font:inherit;font-size:16px;font-weight:700}
+nav .tab.on{background:var(--teal);color:var(--cream);border-color:var(--teal)}
+.pybtn{margin-left:auto;flex:none;border:2px solid #C9961D;background:#fff;color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit;font-weight:700;font-size:15px}
+body.py .pybtn{background:var(--gold)}
+main{max-width:760px;margin:0 auto;padding:10px 12px 80px}
+.sec{display:none}.sec.on{display:block}
+.card{background:#FFFDF7;border:2px solid var(--line);border-radius:18px;padding:14px;margin:14px 0}
+.card h2{margin:0 0 4px;font-size:21px;color:var(--teal)}
+.en{font-family:'Be Vietnam Pro',sans-serif;font-size:13px;color:var(--soft);margin:0 0 8px}
+.q{margin:14px 0 4px;font-weight:700}.q .n{font-family:'Be Vietnam Pro',sans-serif;color:var(--teal);margin-right:6px}
+input.f,textarea.f{width:100%;padding:8px 10px;border:2px solid var(--tq);border-radius:10px;font:inherit;font-size:17px;background:#fff;color:var(--ink)}
+textarea.f{min-height:64px;resize:vertical}
+input.f:focus,textarea.f:focus{outline:3px solid var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0}
+.chip{border:2px solid var(--line);border-radius:999px;padding:2px 10px;font-size:15px;background:#fff;user-select:none;cursor:pointer}
+.chip:active{background:var(--gold)}
+.chip .pyl{font-size:11px}
+.hint{font-family:'Be Vietnam Pro',sans-serif;font-size:12px;color:#8A5D00;margin:8px 0 0}
+.pyl{display:none;font-family:'Be Vietnam Pro',sans-serif;font-size:14px;line-height:1.4;color:#1B6F73;font-weight:400}
+body.py .pyl{display:block}body.py .chip .pyl{display:inline;margin-left:4px}
+.btn{display:block;width:100%;border:0;background:var(--teal);color:var(--cream);font:inherit;font-weight:700;font-size:18px;border-radius:14px;padding:12px;margin-top:14px}
+.out{display:none;background:#fff;border:3px solid var(--gold);border-radius:16px;padding:14px;margin-top:14px;font-size:20px;line-height:1.8}
+.out b{color:var(--teal)}.out .meta{font-family:'Be Vietnam Pro',sans-serif;font-size:13px;color:var(--soft)}
+a.btn{text-align:center;text-decoration:none}
+.ref{margin:6px 0;padding:6px 10px;border-left:5px solid var(--tq);background:#E3F4F3;border-radius:8px}
+.cnt{font-family:'Be Vietnam Pro',sans-serif;font-size:13px;color:var(--soft);text-align:right}
+.cnt.ok{color:var(--ok);font-weight:700}
+</style></head><body>
+<header><div class="bulbs"><i style="background:#F2C14E"></i><i style="background:#E4572E"></i><i style="background:#2BA6A6"></i><i style="background:#F2C14E"></i><i style="background:#FBF7EC"></i><i style="background:#E4572E"></i></div>
+<h1>第一課（二）・從經驗到建議</h1><p>Lesson 1, part 2 · Worksheet · 薔薇老師</p>
+<div class="me"><input id="nm" placeholder="姓名 Name"><input id="st" placeholder="座號 Seat" inputmode="numeric" style="max-width:90px"></div></header>
+<nav><div style="display:flex;gap:6px;overflow-x:auto;flex:1"><button class="tab" data-i="0">第1節</button><button class="tab" data-i="1">第2節</button><button class="tab" data-i="2">第3節</button><button class="tab" data-i="3">第4節</button><button class="tab" data-i="4">第5節</button><button class="tab" data-i="5">第6節</button></div><button class="pybtn" id="pyb">拼音</button></nav>
+<main>
+<section class="sec" data-i="0" id="s0"></section>
+<section class="sec" data-i="1" id="s1"></section><section class="sec" data-i="2" id="s2"></section><section class="sec" data-i="3" id="s3"></section><section class="sec" data-i="4" id="s4"></section><section class="sec" data-i="5" id="s5"></section>
+</main>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const store={get(k,d){try{const v=localStorage.getItem('l2w_'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('l2w_'+k,JSON.stringify(v))}catch(e){}}};
+const A=store.get('a',{});const save=()=>store.set('a',A);
+['nm','st'].forEach(id=>{const el=$('#'+id);el.value=store.get(id,'');el.oninput=()=>store.set(id,el.value)});
+const setPy=v=>{document.body.classList.toggle('py',v);store.set('py',v)};setPy(store.get('py',false));$('#pyb').onclick=()=>setPy(!document.body.classList.contains('py'));
+const PY=t=>`<div class="pyl">${t}</div>`;
+const conds=(k,t,py,opts)=>{opts=opts||[['不同國籍','bù tóng guójí'],['不同性別','bù tóng xìngbié'],['不同班','bù tóng bān']];return `<p class="hint" style="font-size:15px;color:var(--ink)">${t}（三個條件，至少兩個 · at least 2 of 3）</p>${PY(py)}<div class="chk" data-cg="${k}">${opts.map((o,i)=>`<label style="display:block;padding:4px 0"><input type="checkbox" data-ck="${k}${i}"> ${o[0]}${PY(o[1])}</label>`).join('')}<p class="cnt" data-cs="${k}"></p></div>`};
+const AMQ=[[["那天早上天氣怎麼樣？", "Nà tiān zǎoshang tiānqì zěnmeyàng?"], ["阿明打電話給誰？", "Āmíng dǎ diànhuà gěi shéi?"], ["經理為什麼要阿明「到了直接去找李師傅」？", "Jīnglǐ wèishénme yào Āmíng “dào le zhíjiē qù zhǎo Lǐ shīfu”?"]], [["阿明幾點到工廠？", "Āmíng jǐ diǎn dào gōngchǎng?"], ["阿明忘了什麼？", "Āmíng wàng le shénme?"], ["師傅說「安全比什麼都重要」，你同意嗎？為什麼？", "Shīfu shuō “ānquán bǐ shénme dōu zhòngyào”, nǐ tóngyì ma? Wèishénme?"]], [["阿明什麼時候去找經理？", "Āmíng shénme shíhou qù zhǎo jīnglǐ?"], ["阿明想下班以後做什麼？", "Āmíng xiǎng xiàbān yǐhòu zuò shénme?"], ["除了提早出門以外，阿明還會做什麼？這個方法為什麼有用？", "Chúle tízǎo chūmén yǐwài, Āmíng hái huì zuò shénme? Zhège fāngfǎ wèishénme yǒuyòng?"]], [["誰留下來幫阿明？", "Shéi liú xiàlái bāng Āmíng?"], ["小美做什麼？阿明做什麼？", "Xiǎoměi zuò shénme? Āmíng zuò shénme?"], ["小美為什麼提醒阿明工具要放回原來的地方？", "Xiǎoměi wèishénme tíxǐng Āmíng gōngjù yào fàng huí yuánlái de dìfang?"]], [["他們幾點以前做完訂單？", "Tāmen jǐ diǎn yǐqián zuò wán dìngdān?"], ["第二天，經理謝謝誰？", "Dì èr tiān, jīnglǐ xièxie shéi?"], ["經理說「這就是負責任」。你覺得什麼是「負責任」？", "Jīnglǐ shuō “zhè jiù shì fù zérèn”. Nǐ juéde shénme shì “fù zérèn”?"]]];
+const AM={"S": [{"t": "雨中的公車站", "n": [["阿明是越南來的僑生，今年在一家汽車工廠實習。他的師傅姓李，做這行已經二十多年了。", "Āmíng shì Yuènán lái de qiáoshēng, jīnnián zài yì jiā qìchē gōngchǎng shíxí. Tā de shīfu xìng Lǐ, zuò zhè háng yǐjīng èrshí duō nián le."], ["那天早上下著大雨，阿明在公車站等了半個小時，公車還是沒來。他看了看手錶，已經七點五十了。", "Nà tiān zǎoshang xià zhe dàyǔ, Āmíng zài gōngchē zhàn děng le bàn ge xiǎoshí, gōngchē háishi méi lái. Tā kàn le kàn shǒubiǎo, yǐjīng qī diǎn wǔshí le."]]}, {"t": "師傅叫住他", "n": [["阿明到工廠的時候，已經八點半了。他跑得太急，連安全眼鏡都忘了戴，就想去拿工具。", "Āmíng dào gōngchǎng de shíhou, yǐjīng bā diǎn bàn le. Tā pǎo de tài jí, lián ānquán yǎnjìng dōu wàng le dài, jiù xiǎng qù ná gōngjù."]]}, {"t": "辦公室", "n": [["中午休息的時候，阿明去辦公室找王經理。", "Zhōngwǔ xiūxi de shíhou, Āmíng qù bàngōngshì zhǎo Wáng jīnglǐ."]]}, {"t": "一起加班", "n": [["那天下班以後，阿明留下來加班。同事小美看他一個人很辛苦，也留下來幫忙。", "Nà tiān xiàbān yǐhòu, Āmíng liú xiàlái jiābān. Tóngshì Xiǎoměi kàn tā yí ge rén hěn xīnkǔ, yě liú xiàlái bāngmáng."]]}, {"t": "第二天", "n": [["結果，他們八點以前就把訂單都做完了。第二天開會的時候，王經理特別謝謝阿明和小美。", "Jiéguǒ, tāmen bā diǎn yǐqián jiù bǎ dìngdān dōu zuò wán le. Dì èr tiān kāihuì de shíhou, Wáng jīnglǐ tèbié xièxie Āmíng hé Xiǎoměi."]]}], "E": ["自從那天以後，阿明每天都先看天氣預報，下雨天就提早半個小時出門。他也知道了：做錯事不可怕，重要的是要負責任，想辦法解決。", "Zìcóng nà tiān yǐhòu, Āmíng měitiān dōu xiān kàn tiānqì yùbào, xià yǔ tiān jiù tízǎo bàn ge xiǎoshí chūmén. Tā yě zhīdào le: zuò cuò shì bù kěpà, zhòngyào de shì yào fù zérèn, xiǎng bànfǎ jiějué."], "Q": [["阿明為什麼遲到？", "Āmíng wèishénme chídào?"], ["他怎麼跟經理說？", "Tā zěnme gēn jīnglǐ shuō?"], ["李師傅為什麼叫他「等一下」？", "Lǐ shīfu wèishénme jiào tā “děng yíxià”?"], ["阿明怎麼解決遲到的問題？", "Āmíng zěnme jiějué chídào de wèntí?"], ["自從那天以後，阿明有什麼改變？", "Zìcóng nà tiān yǐhòu, Āmíng yǒu shénme gǎibiàn?"]]};
+const chips=(k,ws)=>`<div class="chips">${ws.map(([z,p])=>`<span class="chip" data-k="${k}" data-w="${z}">${z}<span class="pyl">${p}</span></span>`).join('')}</div>`;
+// 第1節
+const Q=[['你在哪裡實習？做什麼工作？','Nǐ zài nǎlǐ shíxí? Zuò shénme gōngzuò?',[['工廠','gōngchǎng'],['餐廳','cāntīng'],['飯店','fàndiàn'],['修車','xiū chē'],['做麵包','zuò miànbāo'],['招呼客人','zhāohu kèrén']]],
+['你每天幾點上班、幾點下班？','Nǐ měitiān jǐ diǎn shàngbān, jǐ diǎn xiàbān?',[['上班','shàngbān'],['下班','xiàbān'],['加班','jiābān'],['早上','zǎoshang'],['晚上','wǎnshang']]],
+['你的師傅和同事怎麼樣？','Nǐ de shīfu hé tóngshì zěnmeyàng?',[['很照顧我','hěn zhàogù wǒ'],['很嚴格','hěn yángé'],['很親切','hěn qīnqiè'],['很忙','hěn máng']]],
+['實習的時候，什麼事最難？','Shíxí de shíhou, shénme shì zuì nán?',[['聽不懂','tīng bù dǒng'],['太累','tài lèi'],['壓力大','yālì dà'],['不習慣','bù xíguàn'],['想家','xiǎng jiā']]],
+['你遇到問題的時候，怎麼辦？','Nǐ yùdào wèntí de shíhou, zěnme bàn?',[['問師傅','wèn shīfu'],['請同事幫忙','qǐng tóngshì bāngmáng'],['做筆記','zuò bǐjì'],['道歉','dàoqiàn']]],
+['自從去實習以後，你有什麼改變？','Zìcóng qù shíxí yǐhòu, nǐ yǒu shénme gǎibiàn?',[['更準時','gèng zhǔnshí'],['更有責任','gèng yǒu zérèn'],['中文進步','Zhōngwén jìnbù'],['早起','zǎo qǐ']]],
+['你學到了什麼？','Nǐ xuédào le shénme?',[['技術','jìshù'],['經驗','jīngyàn'],['安全','ānquán'],['禮貌','lǐmào'],['溝通','gōutōng']]],
+['你想給學弟妹什麼建議？','Nǐ xiǎng gěi xuédìmèi shénme jiànyì?',[['不懂就問','bù dǒng jiù wèn'],['要準時','yào zhǔnshí'],['注意安全','zhùyì ānquán'],['不要怕','bú yào pà']]]];
+$('#s0').innerHTML=`<div class="card"><h2>1. 複習測驗 50 題</h2><p class="en">First: the review quiz (vocabulary + grammar). Screenshot your score card for LINE.</p>${PY('fùxí cèyàn wǔshí tí')}<a class="btn" href="https://tuongvi120800-stack.github.io/ZSGS_DANSHUBAN_ZUOYE02/" target="_blank" rel="noopener">開始測驗 Start the quiz</a></div><div class="card"><h2>2. 採訪我的夥伴</h2><p class="en">Interview your partner. Write KEY WORDS only, not full sentences. Tap a word to add it.</p>${PY('cǎifǎng wǒ de huǒbàn')}
+<div class="q">我的夥伴</div>${PY('wǒ de huǒbàn · my partner')}<input class="f" data-f="partner" placeholder="名字 Name">${conds('pc','我的夥伴跟我……','wǒ de huǒbàn gēn wǒ ……')}
+${Q.map((q,i)=>`<div class="q"><span class="n">${i+1}.</span>${q[0]}</div>${PY(q[1])}<input class="f" data-f="q${i}" placeholder="重點 key words">${chips('q'+i,q[2])}`).join('')}
+<p class="hint">追問：為什麼？後來呢？可以多說一點嗎？ · Ask at least one follow-up for every question.</p></div>
+<div class="card"><h2>介紹我的夥伴</h2><p class="en">Ready to introduce your partner? Use your notes.</p>${PY('jièshào wǒ de huǒbàn')}
+<p>他／她在……實習。他／她覺得最難的是……。自從實習以後，他／她……</p>${PY('Tā zài …… shíxí. Tā juéde zuì nán de shì ……. Zìcóng shíxí yǐhòu, tā ……')}
+<button class="btn" onclick="show0()">看我的筆記 Show my notes</button><div class="out" id="o0"></div></div>
+<div class="card"><h2>3. 阿明遲到了</h2><p class="en">Read each scene first, then listen in class. Answer the 5 questions at the bottom.</p>${PY('Āmíng chídào le')}
+<div class="chips">${[['一批訂單','yì pī dìngdān'],['盡快','jǐnkuài'],['趕過去','gǎn guòqù'],['安全眼鏡','ānquán yǎnjìng'],['零件','língjiàn'],['天氣預報','tiānqì yùbào'],['提早','tízǎo'],['主動','zhǔdòng'],['可怕','kěpà']].map(([z,p])=>`<span class="chip" style="cursor:default">${z}<span class="pyl">${p}</span></span>`).join('')}</div>
+${AM.S.map((sc,i)=>`<div class="q" style="margin-top:16px">第 ${i+1} 場：${sc.t}</div>${sc.n.map(([z,p])=>`<div class="ref">${z}${PY(p)}</div>`).join('')}<p class="hint">聽完回答 · After listening</p>${AMQ[i].map(([z,p],j)=>`<div class="q" style="font-weight:400;margin-top:8px"><span class="n">${j<2?'★':'★★★'}</span>${z}</div>${PY(p)}<input class="f" data-f="as${i}_${j}">`).join('')}`).join('')}
+<div class="q" style="margin-top:16px">聽完再讀 · Read after</div><div class="ref">${AM.E[0]}${PY(AM.E[1])}</div></div>
+<div class="card"><h2>4. 回答問題</h2><p class="en">Short answers are fine.</p>${AM.Q.map(([z,p],i)=>`<div class="q"><span class="n">${i+1}.</span>${z}</div>${PY(p)}<input class="f" data-f="amq${i}">`).join('')}</div>`;
+// 第2節
+const P=[['那時候，我在……實習。','nà shíhou, wǒ zài …… shíxí.','When and where',[]],
+['有一天，我遇到一個問題：……','yǒu yì tiān, wǒ yùdào yí ge wèntí: ……','The problem',[['遲到','chídào'],['聽不懂客人','tīng bù dǒng kèrén'],['做錯事','zuò cuò shì'],['弄壞工具','nòng huài gōngjù'],['太累','tài lèi'],['常常加班','chángcháng jiābān'],['想家','xiǎng jiā'],['吃不習慣','chī bù xíguàn'],['跟同事有誤會','gēn tóngshì yǒu wùhuì'],['受傷','shòushāng']]],
+['雖然我很……，可是我……','suīrán wǒ hěn ……, kěshì wǒ ……','How you solved it',[['緊張','jǐnzhāng'],['害怕','hàipà'],['道歉','dàoqiàn'],['問師傅','wèn shīfu'],['請同事幫忙','qǐng tóngshì bāngmáng'],['早一點出門','zǎo yìdiǎn chūmén'],['做筆記','zuò bǐjì'],['跟主管說','gēn zhǔguǎn shuō'],['多練習','duō liànxí']]],
+['結果……','jiéguǒ ……','The result',[['沒問題了','méi wèntí le'],['經理很滿意','jīnglǐ hěn mǎnyì'],['我慢慢習慣了','wǒ mànmàn xíguàn le']]],
+['自從那次以後，我……','zìcóng nà cì yǐhòu, wǒ ……','What you learned',[['更小心','gèng xiǎoxīn'],['更準時','gèng zhǔnshí'],['不怕問問題','bú pà wèn wèntí'],['學到很多','xuédào hěn duō']]]];
+$('#s1').innerHTML=`<div class="card"><h2>我的實習故事</h2><p class="en">Write your story: 6–8 sentences in total. Use your interview notes. Tap a word to add it.</p>${PY('wǒ de shíxí gùshi')}
+${P.map((p,i)=>`<div class="q"><span class="n">${i+1}.</span>${p[0]}</div>${PY(p[1]+' · '+p[2])}<textarea class="f" data-f="p${i}" placeholder="${p[0]}"></textarea>${p[3].length?chips('p'+i,p[3]):''}`).join('')}
+<div class="cnt" id="cnt"></div>
+<button class="btn" onclick="show1()">看我的故事 Show my story</button><div class="out" id="o1"></div>
+<p class="hint">練習：跟夥伴說兩次，不看手機！ · Practise twice with your partner without looking at your phone.</p></div>`;
+// 第3節
+$('#s2').innerHTML=`<div class="card"><h2>我們這組</h2><p class="en">Groups of 4–5. Your group must match at least 2 of the 3 conditions.</p>${PY('wǒmen zhè zǔ')}<input class="f" data-f="grpmem" placeholder="組員名字 Group members">${conds('gc','我們這組有……','wǒmen zhè zǔ yǒu ……',[['不同國籍的人','bù tóng guójí de rén'],['男生和女生','nánshēng hé nǚshēng'],['不同班的人','bù tóng bān de rén']])}</div><div class="card"><h2>我的祕訣</h2><p class="en">Before the group chooses: write YOUR tip with a reason and an example. Tap a word to add it.</p>${PY('wǒ de mìjué')}
+<div class="q">祕訣：</div>${PY('mìjué')}<input class="f" data-f="tip">${chips('tip',[['準時','zhǔnshí'],['安全第一','ānquán dì yī'],['有禮貌','yǒu lǐmào'],['不懂就問','bù dǒng jiù wèn'],['做筆記','zuò bǐjì'],['照顧身體','zhàogù shēntǐ'],['存錢','cún qián'],['交朋友','jiāo péngyou'],['多說中文','duō shuō Zhōngwén'],['不要怕犯錯','bú yào pà fàn cuò'],['準備好工具','zhǔnbèi hǎo gōngjù'],['早點睡','zǎo diǎn shuì']])}
+<div class="q">因為……</div>${PY('yīnwèi ……')}<textarea class="f" data-f="tipwhy"></textarea>
+<div class="q">比如說，我以前……</div>${PY('bǐrú shuō, wǒ yǐqián ……')}<textarea class="f" data-f="tipex"></textarea>
+<p class="hint">海報寫在紙上 · The poster is made on paper.</p></div>
+<div class="card"><h2>給別組的意見</h2><p class="en">Write your comments on paper (sticky note or back of the poster). Use these frames.</p>${PY('gěi bié zǔ de yìjiàn')}
+${[['我最喜歡第＿個祕訣，因為……','Wǒ zuì xǐhuan dì ＿ ge mìjué, yīnwèi ……'],['這個故事很……（有意思／有用／感動）','Zhège gùshi hěn …… (yǒu yìsi / yǒuyòng / gǎndòng)'],['我建議你們……','Wǒ jiànyì nǐmen ……'],['這句話可以改成：……','Zhè jù huà kěyǐ gǎi chéng: ……'],['分享：我們收到的意見是……。我們改了……','Fēnxiǎng: wǒmen shōudào de yìjiàn shì ……. Wǒmen gǎi le ……']].map(r=>`<div class="ref">${r[0]}${PY(r[1])}</div>`).join('')}</div>`;
+// 第4節
+const ASK=[['請問，實習的時候最難的是什麼？','Qǐngwèn, shíxí de shíhou zuì nán de shì shénme?'],['如果……，我應該怎麼辦？','Rúguǒ ……, wǒ yīnggāi zěnme bàn?'],['你們為什麼覺得……很重要？','Nǐmen wèishénme juéde …… hěn zhòngyào?'],['你剛剛說……，可以多說一點嗎？','Nǐ gānggāng shuō ……, kěyǐ duō shuō yìdiǎn ma?'],['實習以前，我要準備什麼？','Shíxí yǐqián, wǒ yào zhǔnbèi shénme?'],['可以給我一個建議嗎？','Kěyǐ gěi wǒ yí ge jiànyì ma?']];
+const ANS=[['這個問題很好。','Zhège wèntí hěn hǎo.'],['我的建議是……，因為……','Wǒ de jiànyì shì ……, yīnwèi ……'],['比如說，我以前……','Bǐrú shuō, wǒ yǐqián ……'],['如果……，你可以……','Rúguǒ ……, nǐ kěyǐ ……'],['雖然……，可是別擔心，……','Suīrán ……, kěshì bié dānxīn, ……'],['最重要的是……','Zuì zhòngyào de shì ……']];
+const BACK=[['你呢？你實習的時候遇到什麼問題？','Nǐ ne? Nǐ shíxí de shíhou yùdào shénme wèntí?'],['如果是你，你會怎麼辦？','Rúguǒ shì nǐ, nǐ huì zěnme bàn?'],['你覺得我們的祕訣怎麼樣？','Nǐ juéde wǒmen de mìjué zěnmeyàng?'],['你有什麼祕訣可以告訴我們嗎？','Nǐ yǒu shénme mìjué kěyǐ gàosu wǒmen ma?']];
+const TOP=[['加班','jiābān'],['聽不懂','tīng bù dǒng'],['被師傅罵','bèi shīfu mà'],['受傷','shòushāng'],['想家','xiǎng jiā'],['薪水','xīnshuǐ'],['宿舍','sùshè'],['交通','jiāotōng'],['同事','tóngshì'],['請假','qǐngjià'],['壓力','yālì'],['準備什麼','zhǔnbèi shénme']];
+$('#s3').innerHTML=`<div class="card"><h2>一分鐘介紹我們的攤位</h2><p class="en">Everyone writes the 1-minute booth intro, then practises it.</p>${PY('yì fēnzhōng jièshào wǒmen de tānwèi')}
+<div class="q">大家好，歡迎來到「＿＿」！</div>${PY('Dàjiā hǎo, huānyíng lái dào “＿＿”!')}<input class="f" data-f="pt0" placeholder="攤位名字 booth name">
+<div class="q">我們有三個實習祕訣。第一……，第二……，第三……</div>${PY('Wǒmen yǒu sān ge shíxí mìjué. Dì yī ……, dì èr ……, dì sān ……')}<textarea class="f" data-f="pt1"></textarea>
+<div class="q">我給你們說一個真實的故事：……</div>${PY('Wǒ gěi nǐmen shuō yí ge zhēnshí de gùshi: ……')}<textarea class="f" data-f="pt2"></textarea>
+<div class="q">你們有什麼問題嗎？</div>${PY('Nǐmen yǒu shénme wèntí ma?')}
+<button class="btn" onclick="show3()">看我的介紹 Show my intro</button><div class="out" id="o3"></div></div>
+<div class="card"><h2>學弟妹怎麼問</h2><p class="en">Question frames for visitors.</p>${ASK.map(r=>`<div class="ref">${r[0]}${PY(r[1])}</div>`).join('')}
+<p class="hint">問什麼？ · Question ideas</p><div class="chips">${TOP.map(([z,p])=>`<span class="chip" style="cursor:default">${z}<span class="pyl">${p}</span></span>`).join('')}</div></div>
+<div class="card"><h2>學長姐怎麼答</h2><p class="en">Answer frames for hosts.</p>${ANS.map(r=>`<div class="ref">${r[0]}${PY(r[1])}</div>`).join('')}</div>
+<div class="card"><h2>換你問！你問我答，我問你答</h2><p class="en">After answering, hosts ask the visitor back.</p>${BACK.map(r=>`<div class="ref">${r[0]}${PY(r[1])}</div>`).join('')}</div>`;
+// 第5節
+const VIS=i=>`<div class="q">參觀 ${i+1}：第 <select class="f" data-f="v${i}g" style="width:auto;display:inline-block"><option value=""></option>${[1,2,3,4,5].map(n=>`<option>${n}</option>`).join('')}</select> 組</div>${PY('cānguān: dì ＿ zǔ')}
+<div class="q">我問了：</div>${PY('wǒ wèn le')}<input class="f" data-f="v${i}q">
+<div class="q">他們的建議：</div>${PY('tāmen de jiànyì')}<textarea class="f" data-f="v${i}a"></textarea>
+<div class="q">他們問我：</div>${PY('tāmen wèn wǒ')}<input class="f" data-f="v${i}bq">
+<div class="q">我回答：</div>${PY('wǒ huídá')}<textarea class="f" data-f="v${i}ba"></textarea>`;
+$('#s4').innerHTML=`<div class="card"><h2>參觀攤位</h2><p class="en">At each booth: ask at least one question, then answer their question. Note both.</p>${PY('cānguān tānwèi')}${VIS(0)}<hr style="border:0;border-top:2px dashed var(--line);margin:16px 0">${VIS(1)}
+<button class="btn" onclick="show4()">看我的筆記 Show my notes</button><div class="out" id="o4"></div></div>`;
+// 第6節
+$('#s5').innerHTML=`<div class="card"><h2>我聽到最好的建議</h2><p class="en">Choose the best advice you heard and say why.</p>${PY('wǒ tīngdào zuì hǎo de jiànyì')}
+<div class="q">第＿組說：「……」。</div>${PY('Dì ＿ zǔ shuō: “……”.')}<textarea class="f" data-f="best0"></textarea>
+<div class="q">我覺得這是最好的建議，因為……</div>${PY('Wǒ juéde zhè shì zuì hǎo de jiànyì, yīnwèi ……')}<textarea class="f" data-f="best1"></textarea></div>
+<div class="card"><h2>今天的我</h2><p class="en">Exit ticket: 3 sentences.</p>${PY('jīntiān de wǒ')}
+<div class="q">今天我學到了……</div>${PY('jīntiān wǒ xuédào le……')}<textarea class="f" data-f="ex0"></textarea>
+<div class="q">我覺得最難的是……</div>${PY('wǒ juéde zuì nán de shì……')}<textarea class="f" data-f="ex1"></textarea>
+<div class="q">下次我想……</div>${PY('xià cì wǒ xiǎng……')}<textarea class="f" data-f="ex2"></textarea>
+<button class="btn" onclick="show5()">看全部 Show all</button><div class="out" id="o5"></div></div>
+<div class="card"><h2>作業 · Homework</h2><p>錄音一分鐘：「給學弟妹的建議」，傳到 LINE。</p>${PY('lùyīn yì fēnzhōng: “gěi xuédìmèi de jiànyì”, chuán dào LINE.')}<p>複習測驗：錯的題目，看答案再想一想。</p>${PY('fùxí cèyàn: cuò de tímù, kàn dá’àn zài xiǎng yi xiǎng.')}</div>`;
+// tabs
+const go=i=>{$$('.tab').forEach(b=>b.classList.toggle('on',b.dataset.i==i));$$('.sec').forEach(s=>s.classList.toggle('on',s.dataset.i==i));store.set('tab',i)};
+$$('.tab').forEach(b=>b.onclick=()=>go(b.dataset.i));go(store.get('tab',0));
+// conditions
+$$('[data-ck]').forEach(c=>{c.checked=!!A[c.dataset.ck];c.onchange=()=>{A[c.dataset.ck]=c.checked;save();csum()}});
+function csum(){$$('[data-cs]').forEach(p=>{const k=p.dataset.cs;const n=[0,1,2].filter(i=>A[k+i]).length;p.textContent=n>=2?`✓ ${n}/3 可以！OK`:`${n}/3 還不行，換一個人／換組 · Not yet`;p.classList.toggle('ok',n>=2)})}csum();
+// fields
+const count=()=>{const t=[0,1,2,3,4].map(i=>A['p'+i]||'').join('');const n=(t.match(/[。！？!?]/g)||[]).length;const c=$('#cnt');c.textContent=`${n} 句 sentences · ${t.replace(/\s/g,'').length} 字`;c.classList.toggle('ok',n>=6)};
+$$('.f').forEach(e=>{e.value=A[e.dataset.f]||'';e.oninput=()=>{A[e.dataset.f]=e.value;save();count()}});count();
+$$('.chip[data-k]').forEach(c=>c.onclick=()=>{const k=c.dataset.k,el=document.querySelector(`.f[data-f="${k}"]`);const sep=(el.tagName=='INPUT'&&el.value&&!/[、，,\s]$/.test(el.value))?'、':'';el.value+=sep+c.dataset.w;A[k]=el.value;save();count();el.focus()});
+const esc=s=>(s||'').replace(/[&<>]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[m]));
+const meta=()=>`<div class="meta">${esc($('#nm').value)||'?'} · ${esc($('#st').value)||'?'} · ${new Date().toLocaleString()}</div>`;
+function show0(){$('#o0').style.display='block';$('#o0').innerHTML=`<b>我的夥伴：</b>${esc(A.partner)}<br>`+Q.map((q,i)=>`<b>${i+1}.</b> ${esc(A['q'+i])||'—'}`).join('<br>')+meta()}
+function show3(){$('#o3').style.display='block';$('#o3').innerHTML=`大家好，歡迎來到「${esc(A.pt0)}」！${esc(A.pt1)} ${esc(A.pt2)} 你們有什麼問題嗎？`+meta()}
+function show4(){$('#o4').style.display='block';$('#o4').innerHTML=[0,1].map(i=>`<b>第 ${esc(A['v'+i+'g'])||'?'} 組</b>｜我問了：${esc(A['v'+i+'q'])}｜建議：${esc(A['v'+i+'a'])}｜他們問我：${esc(A['v'+i+'bq'])}｜我回答：${esc(A['v'+i+'ba'])}`).join('<br>')+meta()}
+function show5(){$('#o5').style.display='block';$('#o5').innerHTML=`<b>最好的建議：</b>${esc(A.best0)} ${esc(A.best1)}<br><b>今天的我：</b>${esc(A.ex0)} ${esc(A.ex1)} ${esc(A.ex2)}`+meta()}
+function show1(){$('#o1').style.display='block';$('#o1').innerHTML=[0,1,2,3,4].map(i=>esc(A['p'+i])).filter(Boolean).join(' ')+meta()}
+</script></body></html>
